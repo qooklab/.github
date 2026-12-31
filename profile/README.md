@@ -1,4 +1,4 @@
-![QOOK LAB](https://raw.githubusercontent.com/qooklab/.github/main/profile/quiet.svg)
+![Qook LAB](https://raw.githubusercontent.com/qooklab/.github/main/profile/qook.svg)
 
 AI와 데이터로 작은 도구를 만들고, 웹에서 운영하는 과정을 기록합니다.
 
